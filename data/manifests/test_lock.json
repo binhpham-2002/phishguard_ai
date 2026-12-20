@@ -1,0 +1,13 @@
+{
+  "written_at": "2026-10-16T22:10:13.977660+00:00",
+  "sha256": {
+    "phreshphish_test": "03678a2234028a8b21aacd1e1947673ce955ef05bea842d649d86e5c9167eff9",
+    "phishtank_test": "347a0f0d98d83a010acdee1cf4491ff506e13f9e5412858797a2bfb8a4466da7"
+  },
+  "rows": {
+    "train": 361855,
+    "val": 124577,
+    "phreshphish_test": 166542,
+    "phishtank_test": 49105
+  }
+}

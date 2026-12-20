@@ -1,0 +1,39 @@
+project:
+  name: MSET-PROJECT2
+  random_state: 42
+
+paths:
+  data_raw: data/raw
+  data_interim: data/interim
+  data_processed: data/processed
+  manifests: data/manifests
+  models: models
+  reports: reports
+  figures: reports/figures
+
+cleaning:                             # Notebook 03
+  strip_scheme: true                  # all 5,741 URLs without http(s):// are benign - a label cue, so drop the scheme everywhere
+  validation_start: "2025-07-01"      # train rows on or after this date become validation (time split)
+
+data:
+  datasets:
+    phreshphish:
+      source: huggingface
+      repo_id: phreshphish/phreshphish
+      revision: main                    # the resolved commit is recorded in the manifest
+      columns: [url, label, date, target]   # the html column is ~36 GB and is never downloaded
+      raw_file: phreshphish.parquet
+      role: train_and_test              # official split, kept in the `split` column
+      origin_note: "arXiv 2507.10854 · CC BY 4.0, anti-phishing research only"
+      # raw column -> standard column
+      rename: {url: url, label: label, date: date, target: target, split: split}
+      label_map: {benign: 0, phish: 1}
+
+    phishtank:
+      source: local
+      raw_file: verified_online.csv
+      download_url: http://data.phishtank.com/data/online-valid.csv
+      role: external_test               # phishing only, newest data
+      origin_note: "PhishTank verified-and-online feed · snapshot of URLs still online on the download day"
+      rename: {url: url, submission_time: date, target: target, phish_id: phish_id}
+      fixed_label: 1                    # every row is verified phishing

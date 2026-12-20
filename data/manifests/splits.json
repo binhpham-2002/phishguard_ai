@@ -1,0 +1,32 @@
+{
+  "written_at": "2026-10-17T00:51:16.630118+00:00",
+  "settings": {
+    "strip_scheme": true,
+    "validation_start": "2025-07-01",
+    "test_start": "2025-09-08",
+    "phreshphish_end": "2025-12-16",
+    "phishtank_split": "dev = submitted on or before phreshphish_end; test = after"
+  },
+  "files": {
+    "train": {
+      "rows": 361855,
+      "sha256": "1ff73906b63d6b9096c29f26b159218cd0a8c61ed9fb593e4815502f3983870f"
+    },
+    "val": {
+      "rows": 123904,
+      "sha256": "d0d18a608cd02d7b292de661a3df7f05f54c6f1afc4a13a62257a0ab26850044"
+    },
+    "phishtank_dev": {
+      "rows": 21647,
+      "sha256": "b4312ce3063d54a658ce0dd47f4555ab4c034c85c25d974866212b1d9138c475"
+    },
+    "phreshphish_test": {
+      "rows": 166542,
+      "sha256": "465d6e217e8f0be4c4fb70ea65dcb9ffe0ed9df2a1d2ffc4fe4696cba3dcd983"
+    },
+    "phishtank_test": {
+      "rows": 27458,
+      "sha256": "5f6483a62bd23cbec59cc1113694e92ddd1a649464834d079efd4596d081e1a8"
+    }
+  }
+}

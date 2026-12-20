@@ -1,0 +1,30 @@
+{
+  "project": "MSET-PROJECT2",
+  "ingested_at": "2026-10-16T21:00:03.008724+00:00",
+  "files": [
+    {
+      "dataset": "phreshphish",
+      "source": "huggingface",
+      "origin": "phreshphish/phreshphish",
+      "revision": "eabec4b7a66324b79cc8a0ad856d1731dc26fe1a",
+      "file": "phreshphish.parquet",
+      "bytes": 28770273,
+      "sha256": "d656d1673116d5bca640992916c836e7071ccd17867d5f2629d969a460f1e95f",
+      "file_modified_utc": "2026-10-16T20:59:59.728643+00:00",
+      "rows_raw": 666315,
+      "rows_interim": 666315
+    },
+    {
+      "dataset": "phishtank",
+      "source": "local",
+      "origin": "http://data.phishtank.com/data/online-valid.csv",
+      "revision": null,
+      "file": "verified_online.csv",
+      "bytes": 11971247,
+      "sha256": "4318edb544492a23779bdad0a3797ac5ba769440993eb283c88c6eac73b02ef3",
+      "file_modified_utc": "2026-10-16T20:49:17.100880+00:00",
+      "rows_raw": 62428,
+      "rows_interim": 62428
+    }
+  ]
+}
